@@ -89,11 +89,6 @@ public class Principal extends javax.swing.JFrame {
 
         txtInserirNumero.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         txtInserirNumero.setHorizontalAlignment(javax.swing.JTextField.CENTER);
-        txtInserirNumero.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                txtInserirNumeroActionPerformed(evt);
-            }
-        });
         jPanel1.add(txtInserirNumero);
         txtInserirNumero.setBounds(160, 310, 70, 50);
 
@@ -132,10 +127,6 @@ public class Principal extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
-    private void txtInserirNumeroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtInserirNumeroActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_txtInserirNumeroActionPerformed
 
     private void btnNovoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNovoActionPerformed
         sorteio = gerador.nextInt(11);
