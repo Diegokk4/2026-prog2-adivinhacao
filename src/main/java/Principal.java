@@ -38,7 +38,7 @@ public class Principal extends javax.swing.JFrame {
         lblResultado = new javax.swing.JLabel();
         lblAviso = new javax.swing.JLabel();
         lblAviso1 = new javax.swing.JLabel();
-        lblTenteaSorte = new javax.swing.JTextField();
+        txtInserirNumero = new javax.swing.JTextField();
         btnNovo = new javax.swing.JButton();
         btnChutar = new javax.swing.JButton();
 
@@ -69,13 +69,12 @@ public class Principal extends javax.swing.JFrame {
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addContainerGap()
                 .addComponent(lblResultado, javax.swing.GroupLayout.PREFERRED_SIZE, 85, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGap(0, 0, Short.MAX_VALUE))
         );
 
         jPanel1.add(jPanel2);
-        jPanel2.setBounds(150, 100, 112, 100);
+        jPanel2.setBounds(140, 100, 112, 100);
 
         lblAviso.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         lblAviso.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -88,15 +87,15 @@ public class Principal extends javax.swing.JFrame {
         jPanel1.add(lblAviso1);
         lblAviso1.setBounds(0, 220, 400, 40);
 
-        lblTenteaSorte.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
-        lblTenteaSorte.setHorizontalAlignment(javax.swing.JTextField.CENTER);
-        lblTenteaSorte.addActionListener(new java.awt.event.ActionListener() {
+        txtInserirNumero.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
+        txtInserirNumero.setHorizontalAlignment(javax.swing.JTextField.CENTER);
+        txtInserirNumero.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                lblTenteaSorteActionPerformed(evt);
+                txtInserirNumeroActionPerformed(evt);
             }
         });
-        jPanel1.add(lblTenteaSorte);
-        lblTenteaSorte.setBounds(160, 310, 70, 50);
+        jPanel1.add(txtInserirNumero);
+        txtInserirNumero.setBounds(160, 310, 70, 50);
 
         btnNovo.setBackground(new java.awt.Color(153, 153, 255));
         btnNovo.setForeground(new java.awt.Color(255, 255, 255));
@@ -112,11 +111,6 @@ public class Principal extends javax.swing.JFrame {
         btnChutar.setBackground(new java.awt.Color(255, 153, 153));
         btnChutar.setForeground(new java.awt.Color(255, 255, 255));
         btnChutar.setText("Chutar");
-        btnChutar.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseClicked(java.awt.event.MouseEvent evt) {
-                btnChutarMouseClicked(evt);
-            }
-        });
         btnChutar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnChutarActionPerformed(evt);
@@ -139,24 +133,20 @@ public class Principal extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void lblTenteaSorteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_lblTenteaSorteActionPerformed
+    private void txtInserirNumeroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtInserirNumeroActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_lblTenteaSorteActionPerformed
+    }//GEN-LAST:event_txtInserirNumeroActionPerformed
 
     private void btnNovoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNovoActionPerformed
         sorteio = gerador.nextInt(11);
         
         lblResultado.setText("");
         lblAviso.setText("");
-        
+        txtInserirNumero.setText("");
     }//GEN-LAST:event_btnNovoActionPerformed
 
-    private void btnChutarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnChutarMouseClicked
-        
-    }//GEN-LAST:event_btnChutarMouseClicked
-
     private void btnChutarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnChutarActionPerformed
-        int valor = Integer.parseInt(lblTenteaSorte.getText());
+        int valor = Integer.parseInt(txtInserirNumero.getText());
         
         if(sorteio == valor){
             lblAviso1.setText("Você acertou");
@@ -214,6 +204,6 @@ public class Principal extends javax.swing.JFrame {
     private javax.swing.JLabel lblAviso;
     private javax.swing.JLabel lblAviso1;
     private javax.swing.JLabel lblResultado;
-    private javax.swing.JTextField lblTenteaSorte;
+    private javax.swing.JTextField txtInserirNumero;
     // End of variables declaration//GEN-END:variables
 }
